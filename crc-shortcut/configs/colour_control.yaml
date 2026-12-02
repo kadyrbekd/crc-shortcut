@@ -1,0 +1,15 @@
+# Colour-only shortcut floor on the real cohorts.
+train_root: data/raw/NCT-CRC-HE-100K
+train_dataset: nct
+per_class: 2000        # histogram features are cheap; this is plenty
+seed: 0
+bins: 32
+n_estimators: 300
+out_json: results/colour_control.json
+cohorts:
+  external_A:
+    root: data/raw/CRC-VAL-HE-7K
+    dataset: nct
+  cross_B:
+    root: data/raw/Kather_texture_2016_image_tiles_5000
+    dataset: crc5000

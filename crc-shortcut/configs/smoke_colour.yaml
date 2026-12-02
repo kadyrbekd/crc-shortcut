@@ -1,0 +1,14 @@
+train_root: data/synthetic/A_train
+train_dataset: nct
+per_class: null
+seed: 0
+bins: 16
+n_estimators: 80
+out_json: results/smoke_colour_control.json
+cohorts:
+  external_A:
+    root: data/synthetic/A_external
+    dataset: nct
+  cross_B:
+    root: data/synthetic/B
+    dataset: crc5000

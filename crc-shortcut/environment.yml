@@ -1,0 +1,17 @@
+name: crc-shortcut
+channels: [pytorch, conda-forge]
+dependencies:
+  - python=3.11
+  - pytorch>=2.2
+  - torchvision>=0.17
+  - numpy>=1.26
+  - pandas>=2.0
+  - scikit-learn>=1.4
+  - pillow>=10.0
+  - matplotlib>=3.8
+  - pyyaml>=6.0
+  - pip
+  - pip:
+      - timm>=1.0
+      - optuna>=3.6
+      - thop>=0.1.1

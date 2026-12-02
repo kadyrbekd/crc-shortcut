@@ -1,0 +1,300 @@
+{
+  "checkpoint": "/content/drive/MyDrive/crc-stage2/runs/vit_small_crc5000_seed2/best.pt",
+  "model": "vit_small",
+  "trained_on": "crc5000",
+  "device": "cuda",
+  "cohorts": {
+    "internal_val": {
+      "n": 438,
+      "perturbation": "none",
+      "metrics": {
+        "accuracy": 0.9840182648401826,
+        "balanced_accuracy": 0.9833667310984003,
+        "macro_f1": 0.9838877132150774,
+        "weighted_f1": 0.9840077844898559
+      },
+      "per_class": {
+        "ADI": {
+          "precision": 1.0,
+          "recall": 0.9661016949152542,
+          "f1-score": 0.9827586206896551,
+          "support": 59.0
+        },
+        "BACK": {
+          "precision": 0.9846153846153847,
+          "recall": 1.0,
+          "f1-score": 0.9922480620155039,
+          "support": 64.0
+        },
+        "DEB": {
+          "precision": 0.9714285714285714,
+          "recall": 0.9855072463768116,
+          "f1-score": 0.9784172661870504,
+          "support": 69.0
+        },
+        "LYM": {
+          "precision": 0.9857142857142858,
+          "recall": 1.0,
+          "f1-score": 0.9928057553956835,
+          "support": 69.0
+        },
+        "NORM": {
+          "precision": 1.0,
+          "recall": 0.9661016949152542,
+          "f1-score": 0.9827586206896551,
+          "support": 59.0
+        },
+        "STR": {
+          "precision": 0.9692307692307692,
+          "recall": 0.984375,
+          "f1-score": 0.9767441860465116,
+          "support": 64.0
+        },
+        "TUM": {
+          "precision": 0.9814814814814815,
+          "recall": 0.9814814814814815,
+          "f1-score": 0.9814814814814815,
+          "support": 54.0
+        },
+        "accuracy": 0.9840182648401826,
+        "macro avg": {
+          "precision": 0.9846386417814991,
+          "recall": 0.9833667310984003,
+          "f1-score": 0.9838877132150774,
+          "support": 438.0
+        },
+        "weighted avg": {
+          "precision": 0.9842214862762808,
+          "recall": 0.9840182648401826,
+          "f1-score": 0.9840077844898559,
+          "support": 438.0
+        }
+      },
+      "confusion": [
+        [
+          57,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          64,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          68,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          69,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          57,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          63,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          53
+        ]
+      ]
+    },
+    "cross_A": {
+      "n": 5553,
+      "perturbation": "none",
+      "metrics": {
+        "accuracy": 0.7052043940212498,
+        "balanced_accuracy": 0.6537297545936831,
+        "macro_f1": 0.6199667496237228,
+        "weighted_f1": 0.713468507047956
+      },
+      "per_class": {
+        "ADI": {
+          "precision": 0.98796992481203,
+          "recall": 0.9820627802690582,
+          "f1-score": 0.9850074962518741,
+          "support": 1338.0
+        },
+        "BACK": {
+          "precision": 0.9779086892488954,
+          "recall": 0.7839433293978748,
+          "f1-score": 0.8702490170380078,
+          "support": 847.0
+        },
+        "DEB": {
+          "precision": 0.14025777103866566,
+          "recall": 0.5457227138643068,
+          "f1-score": 0.22316043425814233,
+          "support": 339.0
+        },
+        "LYM": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 634.0
+        },
+        "NORM": {
+          "precision": 0.975,
+          "recall": 0.5789473684210527,
+          "f1-score": 0.7265029635901779,
+          "support": 741.0
+        },
+        "STR": {
+          "precision": 0.6128526645768025,
+          "recall": 0.9287410926365796,
+          "f1-score": 0.7384324834749764,
+          "support": 421.0
+        },
+        "TUM": {
+          "precision": 0.8405405405405405,
+          "recall": 0.7566909975669099,
+          "f1-score": 0.7964148527528809,
+          "support": 1233.0
+        },
+        "accuracy": 0.7052043940212498,
+        "macro avg": {
+          "precision": 0.647789941459562,
+          "recall": 0.6537297545936831,
+          "f1-score": 0.6199667496237228,
+          "support": 5553.0
+        },
+        "weighted avg": {
+          "precision": 0.7589793376279019,
+          "recall": 0.7052043940212498,
+          "f1-score": 0.713468507047956,
+          "support": 5553.0
+        }
+      },
+      "confusion": [
+        [
+          1314,
+          2,
+          15,
+          0,
+          0,
+          3,
+          4
+        ],
+        [
+          2,
+          664,
+          180,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          185,
+          2,
+          0,
+          11,
+          128
+        ],
+        [
+          1,
+          0,
+          630,
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          4,
+          0,
+          101,
+          16,
+          429,
+          151,
+          40
+        ],
+        [
+          0,
+          0,
+          16,
+          9,
+          0,
+          391,
+          5
+        ],
+        [
+          9,
+          0,
+          192,
+          9,
+          11,
+          79,
+          933
+        ]
+      ]
+    }
+  },
+  "shortcut": {
+    "grayscale": {
+      "macro_f1": 0.7711660901674114,
+      "retention_ratio": 1.243882983459123
+    },
+    "stain": {
+      "macro_f1": 0.6431660148726878,
+      "retention_ratio": 1.0374201765869626
+    }
+  },
+  "abstention": {
+    "threshold": 0.0,
+    "abstain_rate": 0.0,
+    "accuracy_on_retained": 0.9840182648401826,
+    "n_retained": 438
+  },
+  "abstention_chosen_on": "internal_val",
+  "gaps": {
+    "cross_A": 36.392096359135465
+  },
+  "efficiency": {
+    "params_total": 21668359,
+    "params_trainable": 21668359,
+    "macs_millions": 4240.837248,
+    "device": "cuda",
+    "ms_per_image": 3.388197281253724,
+    "images_per_sec": 295.1422001111969
+  }
+}

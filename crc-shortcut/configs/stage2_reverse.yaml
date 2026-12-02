@@ -1,0 +1,38 @@
+# STAGE 2, REVERSE DIRECTION — train on cohort B, test on cohort A.
+#
+# Settings match configs/stage2_base.yaml wherever they can, so the two
+# directions are comparable. Cohort B has only 4,375 harmonised tiles, so
+# per_class is null (all of it) rather than a subset.
+#
+# Cohort B ships no patient-disjoint held-out set, so the only external cohort
+# here is A. That asymmetry is a property of the data, and belongs in the report.
+model: resnet18            # overridden per unit by src.stage2
+train_root: data/raw/Kather_texture_2016_image_tiles_5000
+train_dataset: crc5000
+per_class: null
+out_dir: runs/placeholder
+
+img_size: 224
+batch_size: 64
+epochs: 12
+patience: 3
+lr: 3.0e-4
+weight_decay: 0.01
+label_smoothing: 0.1
+class_weighted: true
+augment: medium
+freeze: full
+pretrained: true
+val_fraction: 0.1
+num_workers: 2
+seed: 0
+
+checkpoint: runs/placeholder/best.pt
+out_json: results/placeholder.json
+shortcut_cohort: cross_A
+target_accuracy: 0.97
+max_abstain: 0.10
+cohorts:
+  cross_A:
+    root: data/raw/CRC-VAL-HE-7K
+    dataset: nct

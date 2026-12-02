@@ -1,0 +1,12 @@
+# Colour-only floor for the stage-1 run: fit on cohort B, test on cohort A.
+train_root: data/raw/Kather_texture_2016_image_tiles_5000
+train_dataset: crc5000
+per_class: null
+seed: 0
+bins: 32
+n_estimators: 300
+out_json: results/colour_control.json
+cohorts:
+  cross_A:
+    root: data/raw/CRC-VAL-HE-7K
+    dataset: nct

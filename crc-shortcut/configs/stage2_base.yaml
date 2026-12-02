@@ -1,0 +1,42 @@
+# STAGE 2 — sized to finish on Colab, and resumable.
+#
+# The original stage-2 config (35,000 patches x 20 epochs x 2 models x 3 seeds)
+# is roughly 7 GPU-hours, which no free Colab session survives. This trims the
+# subset and the epoch budget to about 25 min per model-seed, so a disconnect
+# costs one unit instead of the whole run.
+#
+# Raise per_class back toward 5000 only if you have Colab Pro or a local GPU.
+model: resnet18            # overridden per unit by src.stage2
+train_root: data/raw/NCT-CRC-HE-100K
+train_dataset: nct
+per_class: 2000            # 2000 x 7 = 14,000 patches
+out_dir: runs/placeholder  # overridden per unit
+
+img_size: 224
+batch_size: 64
+epochs: 12
+patience: 3
+lr: 3.0e-4
+weight_decay: 0.01
+label_smoothing: 0.1
+class_weighted: true
+augment: medium
+freeze: full
+pretrained: true
+val_fraction: 0.1
+num_workers: 2
+seed: 0
+
+# --- evaluation ---
+checkpoint: runs/placeholder/best.pt
+out_json: results/placeholder.json
+shortcut_cohort: external_A
+target_accuracy: 0.97
+max_abstain: 0.10
+cohorts:
+  external_A:
+    root: data/raw/CRC-VAL-HE-7K
+    dataset: nct
+  cross_B:
+    root: data/raw/Kather_texture_2016_image_tiles_5000
+    dataset: crc5000

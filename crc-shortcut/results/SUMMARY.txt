@@ -1,0 +1,111 @@
+CRC-Shortcut — results summary
+================================================================
+generated: 2026-12-02T18:33:32+00:00
+
+ACCURACY (macro-F1 by cohort)
+
+  colour_control.json   model=colour_only_rf  trained_on=nct
+      internal_val     macro-F1=0.9417  bal-acc=0.9415  n=1400  <- reference only
+      external_A       macro-F1=0.7921  bal-acc=0.7936  n=5553
+      cross_B          macro-F1=0.2067  bal-acc=0.2160  n=4375
+
+  resnet18_crc5000_seed0.json   model=resnet18  trained_on=crc5000
+      internal_val     macro-F1=0.9742  bal-acc=0.9737  n=438  <- reference only
+      cross_A          macro-F1=0.3695  bal-acc=0.4821  n=5553
+      gap internal -> cross_A: +60.47 points
+      retention under grayscale: 1.062  (macro-F1 0.3923)
+      retention under stain: 1.011  (macro-F1 0.3737)
+
+  resnet18_crc5000_seed1.json   model=resnet18  trained_on=crc5000
+      internal_val     macro-F1=0.9572  bal-acc=0.9573  n=438  <- reference only
+      cross_A          macro-F1=0.3641  bal-acc=0.4842  n=5553
+      gap internal -> cross_A: +59.31 points
+      retention under grayscale: 0.732  (macro-F1 0.2664)
+      retention under stain: 0.916  (macro-F1 0.3335)
+
+  resnet18_crc5000_seed2.json   model=resnet18  trained_on=crc5000
+      internal_val     macro-F1=0.9842  bal-acc=0.9841  n=438  <- reference only
+      cross_A          macro-F1=0.4707  bal-acc=0.4961  n=5553
+      gap internal -> cross_A: +51.35 points
+      retention under grayscale: 1.047  (macro-F1 0.4927)
+      retention under stain: 0.957  (macro-F1 0.4505)
+
+  resnet18_nct_seed0.json   model=resnet18  trained_on=nct
+      internal_val     macro-F1=0.9914  bal-acc=0.9914  n=1400  <- reference only
+      external_A       macro-F1=0.9821  bal-acc=0.9843  n=5553
+      cross_B          macro-F1=0.6196  bal-acc=0.6761  n=4375
+      gap internal -> external_A: +0.93 points
+      gap internal -> cross_B: +37.18 points
+      retention under grayscale: 0.459  (macro-F1 0.4508)
+      retention under stain: 0.931  (macro-F1 0.9145)
+
+  resnet18_nct_seed1.json   model=resnet18  trained_on=nct
+      internal_val     macro-F1=0.9940  bal-acc=0.9941  n=1400  <- reference only
+      external_A       macro-F1=0.9807  bal-acc=0.9832  n=5553
+      cross_B          macro-F1=0.6294  bal-acc=0.6832  n=4375
+      gap internal -> external_A: +1.33 points
+      gap internal -> cross_B: +36.46 points
+      retention under grayscale: 0.508  (macro-F1 0.4986)
+      retention under stain: 0.918  (macro-F1 0.9002)
+
+  resnet18_nct_seed2.json   model=resnet18  trained_on=nct
+      internal_val     macro-F1=0.9945  bal-acc=0.9944  n=1400  <- reference only
+      external_A       macro-F1=0.9775  bal-acc=0.9819  n=5553
+      cross_B          macro-F1=0.5931  bal-acc=0.6402  n=4375
+      gap internal -> external_A: +1.70 points
+      gap internal -> cross_B: +40.14 points
+      retention under grayscale: 0.474  (macro-F1 0.4631)
+      retention under stain: 0.928  (macro-F1 0.9074)
+
+  vit_small_crc5000_seed0.json   model=vit_small  trained_on=crc5000
+      internal_val     macro-F1=0.9831  bal-acc=0.9826  n=438  <- reference only
+      cross_A          macro-F1=0.5919  bal-acc=0.6265  n=5553
+      gap internal -> cross_A: +39.13 points
+      retention under grayscale: 0.819  (macro-F1 0.4846)
+      retention under stain: 1.012  (macro-F1 0.5992)
+
+  vit_small_crc5000_seed1.json   model=vit_small  trained_on=crc5000
+      internal_val     macro-F1=0.9564  bal-acc=0.9566  n=438  <- reference only
+      cross_A          macro-F1=0.3862  bal-acc=0.4616  n=5553
+      gap internal -> cross_A: +57.02 points
+      retention under grayscale: 1.388  (macro-F1 0.5360)
+      retention under stain: 1.156  (macro-F1 0.4464)
+
+  vit_small_crc5000_seed2.json   model=vit_small  trained_on=crc5000
+      internal_val     macro-F1=0.9839  bal-acc=0.9834  n=438  <- reference only
+      cross_A          macro-F1=0.6200  bal-acc=0.6537  n=5553
+      gap internal -> cross_A: +36.39 points
+      retention under grayscale: 1.244  (macro-F1 0.7712)
+      retention under stain: 1.037  (macro-F1 0.6432)
+
+  vit_small_nct_seed0.json   model=vit_small  trained_on=nct
+      internal_val     macro-F1=0.9928  bal-acc=0.9930  n=1400  <- reference only
+      external_A       macro-F1=0.9855  bal-acc=0.9871  n=5553
+      cross_B          macro-F1=0.6259  bal-acc=0.6789  n=4375
+      gap internal -> external_A: +0.73 points
+      gap internal -> cross_B: +36.69 points
+      retention under grayscale: 0.896  (macro-F1 0.8835)
+      retention under stain: 0.959  (macro-F1 0.9451)
+
+  vit_small_nct_seed1.json   model=vit_small  trained_on=nct
+      internal_val     macro-F1=0.9890  bal-acc=0.9889  n=1400  <- reference only
+      external_A       macro-F1=0.9825  bal-acc=0.9841  n=5553
+      cross_B          macro-F1=0.5820  bal-acc=0.6363  n=4375
+      gap internal -> external_A: +0.65 points
+      gap internal -> cross_B: +40.70 points
+      retention under grayscale: 0.811  (macro-F1 0.7965)
+      retention under stain: 0.929  (macro-F1 0.9131)
+
+  vit_small_nct_seed2.json   model=vit_small  trained_on=nct
+      internal_val     macro-F1=0.9896  bal-acc=0.9897  n=1400  <- reference only
+      external_A       macro-F1=0.9704  bal-acc=0.9734  n=5553
+      cross_B          macro-F1=0.6588  bal-acc=0.7093  n=4375
+      gap internal -> external_A: +1.92 points
+      gap internal -> cross_B: +33.08 points
+      retention under grayscale: 0.775  (macro-F1 0.7525)
+      retention under stain: 0.972  (macro-F1 0.9432)
+
+COLOUR-ONLY FLOOR (the number every model must be read against)
+      internal_val     macro-F1=0.9417  acc=0.9421
+      external_A       macro-F1=0.7921  acc=0.8532
+      cross_B          macro-F1=0.2067  acc=0.2160

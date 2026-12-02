@@ -1,0 +1,40 @@
+# Synthetic smoke test: proves the pipeline runs end to end in under a minute.
+# Not a scientific result - see src/make_synthetic.py.
+model: resnet18
+train_root: data/synthetic/A_train
+train_dataset: nct
+per_class: null
+out_dir: runs/smoke
+
+img_size: 64
+batch_size: 16
+epochs: 2
+patience: 2
+lr: 1.0e-3
+weight_decay: 0.01
+label_smoothing: 0.1
+class_weighted: true
+augment: light
+freeze: head
+pretrained: false
+val_fraction: 0.25
+num_workers: 0
+seed: 0
+device: cpu
+
+checkpoint: runs/smoke/best.pt
+out_json: results/smoke.json
+threshold_cohort: internal_val
+shortcut_cohort: external_A
+target_accuracy: 0.50
+max_abstain: 0.50
+cohorts:
+  internal_val:
+    root: data/synthetic/A_train
+    dataset: nct
+  external_A:
+    root: data/synthetic/A_external
+    dataset: nct
+  cross_B:
+    root: data/synthetic/B
+    dataset: crc5000

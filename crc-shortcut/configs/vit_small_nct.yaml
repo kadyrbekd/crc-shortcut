@@ -1,0 +1,36 @@
+# Train on cohort A (NCT-CRC-HE-100K), evaluate on A-external and cohort B.
+model: vit_small
+train_root: data/raw/NCT-CRC-HE-100K
+train_dataset: nct
+per_class: 5000          # balanced subset for the search; null = full cohort
+out_dir: runs/vit_small_nct_seed0
+
+img_size: 224
+batch_size: 64
+epochs: 20
+patience: 4
+lr: 3.0e-4
+weight_decay: 0.01
+label_smoothing: 0.1
+class_weighted: true
+augment: medium
+freeze: full
+pretrained: true
+val_fraction: 0.1
+num_workers: 2
+seed: 0
+
+# --- evaluation ---
+checkpoint: runs/vit_small_nct_seed0/best.pt
+out_json: results/vit_small_nct_seed0.json
+threshold_cohort: internal_val
+shortcut_cohort: external_A
+target_accuracy: 0.97
+max_abstain: 0.10
+cohorts:
+  external_A:
+    root: data/raw/CRC-VAL-HE-7K
+    dataset: nct
+  cross_B:
+    root: data/raw/Kather_texture_2016_image_tiles_5000
+    dataset: crc5000
